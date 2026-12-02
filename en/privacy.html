@@ -77,7 +77,7 @@
 
   <p class="eyebrow">Time Sensei</p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 13 October 2026 · <a href="../tr/privacy.html">Türkçe</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt/privacy.html">Português</a> · <a href="../fr/privacy.html">Français</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../zh/privacy.html">中文</a></p>
+  <p class="updated">Last updated: 3 December 2026 · <a href="../tr/privacy.html">Türkçe</a> · <a href="../es/privacy.html">Español</a> · <a href="../pt/privacy.html">Português</a> · <a href="../fr/privacy.html">Français</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../zh/privacy.html">中文</a></p>
 
   <p>Time Sensei is a timing game. This policy describes exactly what the app
   collects, why, and who else can see it. It is written against what the app
@@ -91,6 +91,7 @@
     <ul>
       <li>You can play without creating an account or giving us your name or email.</li>
       <li>We collect your scores, so your history and rankings work.</li>
+      <li>Your daily game and progress are kept with your account, so they come with you when you sign in on another device.</li>
       <li>We collect crash reports, so the app can be fixed when it breaks.</li>
       <li>We record a few moments of use, such as opening the app or finishing your first round, to see where new players stop.</li>
       <li>Time Sensei shows <strong>ads</strong>, supplied by Google AdMob, and they never appear during a round. Your scores are never sold or given to data brokers.</li>
@@ -113,8 +114,12 @@
   rounds you survived and your average error.</p>
   <p><strong>Why:</strong> rankings and your own performance history.</p>
 
+  <h3>Your daily game and progress</h3>
+  <p>Your account also keeps each day's game: the date, every round's mode, result and score, the day's total, and the streak the day ended on. For each install of the game it keeps that install's totals: rounds played per mode, your best timing error per mode and your best Survival run, under a random identifier the app makes for that install, not a hardware identifier.</p>
+  <p><strong>Why:</strong> so that when you sign in with the same account on another device, or after reinstalling, your day, your streak and the modes you have opened come with you. These records are not used for ads, are not shared, and are deleted with your account.</p>
+
   <h3>How you use the app</h3>
-  <p>A few moments are recorded with a timestamp and your anonymous account: opening the app (at most once a day), the choices on first launch, reaching your 1st, 2nd, 3rd, 5th, 10th and later rounds, finishing the daily session, tapping share, and creating or joining a lobby. Each one carries the app version and a detail or two of that moment, such as the game mode. Opening the app also carries the region and language set on your phone (such as FR and fr), so we can see which countries players come from. Nothing about your location, your contacts or other apps.</p>
+  <p>A few moments are recorded with a timestamp and your anonymous account: opening the app (at most once a day), the choices on first launch, reaching your 1st, 2nd, 3rd, 5th, 10th and later rounds, finishing the daily session, tapping share, opening the app from a reminder, creating or joining a lobby, and an ad being shown or an optional ad being watched to the end. Each one carries the app version and a detail or two of that moment, such as the game mode. Opening the app also carries the region and language set on your phone (such as FR and fr), so we can see which countries players come from. Nothing about your location, your contacts or other apps.</p>
   <p><strong>Why:</strong> to see where new players stop, so the game can be improved right there. These records are not used for ads, are not shared, and are deleted with your account.</p>
 
   <h3>Crash and error reports</h3>
@@ -141,9 +146,7 @@
   <p>The following never leaves your phone. It lives in the app's local storage
   and is deleted when you delete the app:</p>
   <ul>
-    <li>Your rank and streak progress</li>
-    <li>Which modes you have unlocked and how many rounds you have played in each</li>
-    <li>Your best timing error per mode</li>
+    <li>Your rank</li>
     <li>Achievements</li>
     <li>Daily quests</li>
     <li>Time IQ results and history</li>
@@ -157,7 +160,7 @@
         <tr><th>Service</th><th>What it handles</th><th>Where</th></tr>
       </thead>
       <tbody>
-        <tr><td>Supabase</td><td>Account, scores, usage events, notification token</td><td>Cloud database</td></tr>
+        <tr><td>Supabase</td><td>Account, scores, daily games and progress, usage events, notification token</td><td>Cloud database</td></tr>
         <tr><td>Sentry</td><td>Crash and error reports</td><td>Cloud, EU region</td></tr>
         <tr><td>Google</td><td>Sign in with Google</td><td>Google's own services</td></tr>
         <tr><td>Apple</td><td>Sign in with Apple, push delivery, App Store analytics</td><td>Apple's own services</td></tr>
@@ -169,11 +172,7 @@
 
   <h2>Tracking and advertising</h2>
   <p>Time Sensei shows ads through Google AdMob.</p>
-  <p><strong>Ads never appear during a round.</strong> At most three a day, at
-  least four minutes apart, and only when you leave a finished Survival run or
-  close your daily recap. None at all until you have played twenty rounds. One
-  further ad is entirely optional and appears only if you choose it: after a
-  missed day, watching it protects your streak instead of losing it.</p>
+  <p><strong>Ads never appear during a round.</strong> At most three a day, at least four minutes apart, and only at a break: when you leave a finished Survival run, or between two rounds of free play once your daily five are done, at most once every ten rounds. None at all until you have played twenty rounds. Two more kinds of ad are entirely optional and appear only if you choose them: after a missed day, watching one protects your streak instead of losing it, and when your Survival runs for the day are used up, watching one gives you three more.</p>
   <p>To show an ad, AdMob receives your device's IP address, general device
   information, and an advertising identifier if you have allowed one. On iOS the
   app asks for that permission through Apple's App Tracking Transparency prompt.
@@ -190,7 +189,7 @@
   <h2>How long data is kept</h2>
   <p>Scores and account records are kept while your account exists. Crash
   reports are kept for a limited retention window by Sentry and then deleted
-  automatically. Usage events are kept the same way and are deleted with the account.</p>
+  automatically. Usage events are kept the same way and are deleted with the account. Daily games and progress are kept while your account exists and are deleted with it.</p>
 
   <h2>Your choices</h2>
   <ul>
@@ -199,7 +198,7 @@
     <li><strong>Turn off notifications</strong> in the app's settings, or in iOS
     Settings, and no token is stored.</li>
     <li><strong>Delete everything.</strong> In the app: Settings → Delete
-    Account, which removes your account and its scores from the server. You can
+    Account, which removes your account, its scores and your progress from the server. You can
     also write to the address above to request it. Deleting the app removes all
     on-device data immediately.</li>
   </ul>

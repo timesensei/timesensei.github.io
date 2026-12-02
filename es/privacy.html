@@ -77,7 +77,7 @@
 
   <p class="eyebrow">Time Sensei</p>
   <h1>Política de Privacidad</h1>
-  <p class="updated">Última actualización: 13 de octubre de 2026 · <a href="../en/privacy.html">English</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pt/privacy.html">Português</a> · <a href="../fr/privacy.html">Français</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../zh/privacy.html">中文</a></p>
+  <p class="updated">Última actualización: 3 de diciembre de 2026 · <a href="../en/privacy.html">English</a> · <a href="../tr/privacy.html">Türkçe</a> · <a href="../pt/privacy.html">Português</a> · <a href="../fr/privacy.html">Français</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../id/privacy.html">Bahasa Indonesia</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../ko/privacy.html">한국어</a> · <a href="../zh/privacy.html">中文</a></p>
 
   <p>Time Sensei es un juego de precisión temporal. Esta política describe exactamente qué recopila la aplicación, por qué y quién más puede verlo. Está escrita según lo que la aplicación hace realmente: cada punto corresponde a código real y a una tabla real de base de datos.</p>
 
@@ -88,6 +88,7 @@
     <ul>
     <li>Puedes jugar sin crear una cuenta ni darnos tu nombre o correo.</li>
     <li>Recopilamos tus puntuaciones para que funcionen tu historial y las clasificaciones.</li>
+    <li>Tu juego del día y tu progreso se guardan con tu cuenta, para que vengan contigo cuando inicies sesión en otro dispositivo.</li>
     <li>Recopilamos informes de fallos para poder arreglar la aplicación cuando se rompe.</li>
     <li>Registramos algunos momentos de uso, como abrir la app o terminar tu primera ronda, para ver dónde lo dejan los jugadores nuevos.</li>
     <li>Time Sensei muestra <strong>anuncios</strong> a través de Google AdMob, y nunca aparecen durante una ronda. Tus puntuaciones nunca se venden ni se ceden a intermediarios de datos.</li>
@@ -104,8 +105,12 @@
   <p>Cada ronda completada registra el modo de juego, la puntuación y a qué distancia quedaste del objetivo, con fecha y hora. Las partidas de Supervivencia registran además cuántas rondas sobreviviste y tu error medio.</p>
   <p><strong>&rarr;</strong> clasificaciones y tu propio historial de rendimiento.</p>
 
+  <h3>Tu juego del día y tu progreso</h3>
+  <p>Tu cuenta también guarda el juego de cada día: la fecha, el modo, el resultado y la puntuación de cada ronda, el total del día y la racha con la que terminó el día. Para cada instalación del juego guarda sus totales: rondas jugadas por modo, tu mejor error de precisión por modo y tu mejor partida de Supervivencia, con un identificador aleatorio que la aplicación crea para esa instalación, no un identificador de hardware.</p>
+  <p><strong>&rarr;</strong> para que, cuando inicies sesión con la misma cuenta en otro dispositivo o después de reinstalar, tu día, tu racha y los modos que has desbloqueado vengan contigo. Estos registros no se usan para publicidad, no se comparten y se eliminan con tu cuenta.</p>
+
   <h3>Cómo usas la app</h3>
-  <p>Se registran algunos momentos, con fecha y hora y tu cuenta anónima: abrir la app (como mucho una vez al día), las elecciones del primer inicio, llegar a tu ronda 1, 2, 3, 5, 10 y siguientes, terminar la sesión diaria, tocar compartir y crear una sala o unirte a una. Cada uno lleva la versión de la app y uno o dos detalles de ese momento, como el modo de juego. Abrir la app también incluye la región y el idioma configurados en tu teléfono (por ejemplo FR y fr), para ver de qué países vienen los jugadores. Nada sobre tu ubicación, tus contactos ni otras apps.</p>
+  <p>Se registran algunos momentos, con fecha y hora y tu cuenta anónima: abrir la app (como mucho una vez al día), las elecciones del primer inicio, llegar a tu ronda 1, 2, 3, 5, 10 y siguientes, terminar la sesión diaria, tocar compartir, abrir la app desde un recordatorio, crear una sala o unirte a una, que se muestre un anuncio y ver hasta el final un anuncio opcional. Cada uno lleva la versión de la app y uno o dos detalles de ese momento, como el modo de juego. Abrir la app también incluye la región y el idioma configurados en tu teléfono (por ejemplo FR y fr), para ver de qué países vienen los jugadores. Nada sobre tu ubicación, tus contactos ni otras apps.</p>
   <p><strong>&rarr;</strong> para ver dónde lo dejan los jugadores nuevos y mejorar el juego justo ahí. Estos registros no se usan para anuncios, no se comparten y se eliminan con tu cuenta.</p>
 
   <h3>Informes de fallos y errores</h3>
@@ -121,9 +126,7 @@
   <h2>Qué se queda solo en tu dispositivo</h2>
   <p>Lo siguiente nunca sale de tu teléfono. Vive en el almacenamiento local de la aplicación y se borra cuando la eliminas:</p>
   <ul>
-    <li>Tu rango y el progreso de tu racha</li>
-    <li>Qué modos has desbloqueado y cuántas rondas has jugado en cada uno</li>
-    <li>Tu mejor error de precisión por modo</li>
+    <li>Tu rango</li>
     <li>Logros</li>
     <li>Misiones diarias</li>
     <li>Resultados e historial de Time IQ</li>
@@ -137,7 +140,7 @@
         <tr><th>Servicio</th><th>De qué se encarga</th><th>Dónde</th></tr>
       </thead>
       <tbody>
-        <tr><td>Supabase</td><td>Cuenta, puntuaciones, eventos de uso, token de notificaciones</td><td>Base de datos en la nube</td></tr>
+        <tr><td>Supabase</td><td>Cuenta, puntuaciones, juegos del día y progreso, eventos de uso, token de notificaciones</td><td>Base de datos en la nube</td></tr>
         <tr><td>Sentry</td><td>Informes de fallos y errores</td><td>Nube, región de la UE</td></tr>
         <tr><td>Google</td><td>Iniciar sesión con Google</td><td>Servicios propios de Google</td></tr>
         <tr><td>Apple</td><td>Iniciar sesión con Apple, envío de notificaciones, analíticas de la App Store</td><td>Servicios propios de Apple</td></tr>
@@ -149,12 +152,7 @@
 
   <h2>Seguimiento y publicidad</h2>
   <p>Time Sensei muestra anuncios a través de Google AdMob.</p>
-  <p><strong>Los anuncios nunca aparecen durante una ronda.</strong> Como máximo
-  tres al día, con al menos cuatro minutos entre ellos, y solo al salir de una
-  partida de Supervivencia terminada o al cerrar tu resumen diario. Ninguno
-  hasta que hayas jugado veinte rondas. Hay un anuncio más, totalmente opcional,
-  que solo aparece si tú lo eliges: tras un día perdido, verlo protege tu racha
-  en lugar de perderla.</p>
+  <p><strong>Los anuncios nunca aparecen durante una ronda.</strong> Como máximo tres al día, con al menos cuatro minutos entre ellos, y solo en una pausa: al salir de una partida de Supervivencia terminada o, cuando ya completaste tus cinco rondas del día, entre dos rondas de juego libre, como mucho una vez cada diez rondas. Ninguno hasta que hayas jugado veinte rondas. Hay dos tipos de anuncio más, totalmente opcionales, que solo aparecen si tú los eliges: tras un día perdido, ver uno protege tu racha en lugar de perderla, y cuando se te acaban las partidas de Supervivencia del día, ver uno te da tres más.</p>
   <p>Para mostrar un anuncio, AdMob recibe la dirección IP de tu dispositivo,
   información general del dispositivo y un identificador publicitario si lo has
   permitido. En iOS, la aplicación pide ese permiso mediante el aviso de App
@@ -171,13 +169,13 @@
   cuenta nunca se comparten con anunciantes.</p>
 
   <h2>Cuánto tiempo se conservan los datos</h2>
-  <p>Las puntuaciones y los registros de cuenta se conservan mientras exista tu cuenta. Los informes de fallos se conservan durante un periodo limitado en Sentry y después se borran automáticamente. Los eventos de uso se conservan del mismo modo y se eliminan con la cuenta.</p>
+  <p>Las puntuaciones y los registros de cuenta se conservan mientras exista tu cuenta. Los informes de fallos se conservan durante un periodo limitado en Sentry y después se borran automáticamente. Los eventos de uso se conservan del mismo modo y se eliminan con la cuenta. Los juegos del día y el progreso se conservan mientras exista tu cuenta y se eliminan con ella.</p>
 
   <h2>Tus opciones</h2>
   <ul>
     <li><strong>Juega de forma anónima.</strong> No inicies sesión y nada de esto queda conectado a una identidad real.</li>
     <li><strong>Desactiva las notificaciones</strong> en los ajustes de la aplicación o en los Ajustes de iOS, y no se guardará ningún token.</li>
-    <li><strong>Bórralo todo.</strong> En la aplicación: Ajustes &rarr; Eliminar cuenta, que elimina tu cuenta y sus puntuaciones del servidor. También puedes escribir a la dirección de arriba para solicitarlo. Eliminar la aplicación borra de inmediato todos los datos del dispositivo.</li>
+    <li><strong>Bórralo todo.</strong> En la aplicación: Ajustes &rarr; Eliminar cuenta, que elimina tu cuenta, sus puntuaciones y tu progreso del servidor. También puedes escribir a la dirección de arriba para solicitarlo. Eliminar la aplicación borra de inmediato todos los datos del dispositivo.</li>
   </ul>
 
   <h2>Menores</h2>
